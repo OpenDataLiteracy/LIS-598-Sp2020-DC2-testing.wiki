@@ -13,7 +13,7 @@ Modules from previous years / plan for 2020
 * Module 9 (Mar 2- 8): Data Ethics
 * Module 10 (Mar 9 -13) Future Directions
  
-** DC 2 Modules Sp2020** 
+**DC 2 Modules Sp2020** 
 - Module 5 Data on the Web (Apr 29-May 5)
   - APIs 
 - Module 1 Tidy Data (Apr 1-7)
